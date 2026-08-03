@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Feliz cumpleaños ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Música -->
+
+    <audio id="musica" loop>
+
+        <source src="Alvaro Diaz - Gatillera (Audio).mp3" type="audio/mpeg">
+
+    </audio>
+
+    <main id="app">
+
+        <!-- ========================= -->
+        <!-- BIENVENIDA -->
+        <!-- ========================= -->
+
+        <section id="pantallaBienvenida" class="pantalla">
+
+            <h3>Feliz cumpleaños</h3>
+
+            <h1>Angela</h1>
+
+            <p class="frase">
+                Hay historias que nunca terminan.
+            </p>
+
+            <button id="btnComenzar">
+                Comenzar
+            </button>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- CONTADOR -->
+        <!-- ========================= -->
+
+        <section id="pantallaContador" class="pantalla oculto">
+
+            <h2>Han pasado</h2>
+
+            <h1 id="dias">000</h1>
+
+            <p>
+                días entre la última vez que nos vimos
+                y este cumpleaños.
+            </p>
+
+            <small>
+                El tiempo siguió avanzando...
+                pero algunos recuerdos decidieron quedarse.
+            </small>
+
+            <button id="btnContinuar">
+                Comenzar el recorrido
+            </button>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- QUIZ -->
+        <!-- ========================= -->
+
+        <section id="pantallaQuiz" class="pantalla oculto">
+
+            <h3 id="numeroPregunta">
+                Pregunta 1 de 5
+            </h3>
+
+            <h2 id="pregunta"></h2>
+
+            <div id="opciones"></div>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- 20 RAZONES -->
+        <!-- ========================= -->
+
+        <section id="pantallaRazones" class="pantalla oculto">
+
+            <h3>Antes de terminar...</h3>
+
+            <h1>20 razones ❤️</h1>
+
+            <p class="frase">
+
+                Por las que siempre vas a ser alguien importante para mí.
+
+            </p>
+
+            <div id="tarjetaRazon">
+
+                <h2 id="numeroRazon">
+                    Razón #1
+                </h2>
+
+                <p id="textoRazon"></p>
+
+            </div>
+
+            <button id="btnSiguienteRazon">
+
+                Siguiente razón
+
+            </button>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- CARTA -->
+        <!-- ========================= -->
+
+        <section id="pantallaCarta" class="pantalla oculto">
+
+            <div class="overlay"></div>
+
+            <div class="contenidoCarta">
+
+                <h3>Gracias por llegar hasta aquí</h3>
+
+                <h1>❤️</h1>
+
+                <p id="textoCarta"></p>
+
+                <div id="collageFinal">
+
+                    <img src="xxxxxxxxx.png" alt="Collage de recuerdos">
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
